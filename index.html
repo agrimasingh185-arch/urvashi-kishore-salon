@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urvashi Kishore | Makeup Studio & Salon</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <a href="#home" class="logo">
+            URVASHI <span>KISHORE.</span>
+            <small>MAKEUP STUDIO & SALON</small>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#services">SERVICES</a>
+            <a href="#courses">COURSES</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="eyebrow">BEAUTY • ARTISTRY • EXPRESSION</p>
+
+            <h1>
+                BEAUTY<br>
+                IS AN <span>ART.</span>
+            </h1>
+
+            <p class="hero-description">
+                Makeup, hair and nail artistry for every version of you.
+                Discover beauty services and professional courses
+                at Urvashi Kishore Makeup Studio and Salon.
+            </p>
+
+            <a href="#services" class="yellow-button">
+                EXPLORE OUR SERVICES ↗
+            </a>
+        </div>
+
+        <div class="hero-art">
+            <div class="art-circle circle-one"></div>
+            <div class="art-circle circle-two"></div>
+
+            <div class="art-text">
+                <span>BE</span>
+                <strong>BOLD.</strong>
+                <span>BE YOU.</span>
+            </div>
+
+            <div class="art-star star-one">✳</div>
+            <div class="art-star star-two">✳</div>
+            <div class="art-star star-three">✦</div>
+        </div>
+
+        <div class="hero-number">01 / BEAUTY STUDIO</div>
+
+    </section>
+
+
+    <!-- MOVING STRIP -->
+    <div class="marquee">
+        <div class="marquee-track">
+            MAKEUP ARTISTRY ✳ HAIR TRANSFORMATIONS ✳ NAIL ART ✳
+            BEAUTY COURSES ✳ MAKEUP ARTISTRY ✳ HAIR TRANSFORMATIONS ✳
+            NAIL ART ✳ BEAUTY COURSES ✳
+        </div>
+    </div>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
+
+        <div class="section-label">
+            <span>01</span> / ABOUT THE STUDIO
+        </div>
+
+        <div class="about-content">
+            <h2>
+                YOUR BEAUTY.<br>
+                YOUR <span>EXPRESSION.</span>
+            </h2>
+
+            <div class="about-description">
+                <p>
+                    Welcome to Urvashi Kishore Makeup Studio and Salon,
+                    a place for beauty, creativity and personal style.
+                </p>
+
+                <p>
+                    From makeup and hairstyling to nail services and
+                    professional beauty courses, explore services
+                    designed for different occasions and individual
+                    preferences.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    VISIT OUR STUDIO ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="about-bottom">
+            <span>MAKEUP</span>
+            <span>HAIR</span>
+            <span>NAILS</span>
+            <span>EDUCATION</span>
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services section-padding" id="services">
+
+        <div class="section-label">
+            <span>02</span> / WHAT WE OFFER
+        </div>
+
+        <div class="section-heading">
+            <h2>THE <span>SERVICES.</span></h2>
+            <p>Find the service that matches your style.</p>
+        </div>
+
+
+        <!-- MAKEUP -->
+        <div class="service-card">
+            <button class="service-toggle" data-service="makeup-services" aria-expanded="false">
+                <span class="service-number">01</span>
+                <span class="service-name">MAKEUP & BEAUTY</span>
+                <span class="service-symbol">+</span>
+            </button>
+
+            <div class="service-details" id="makeup-services" hidden>
+                <ul>
+                    <li>Bridal Makeup</li>
+                    <li>Airbrush Makeup</li>
+                    <li>Eye Makeup</li>
+                    <li>Beauty Makeovers</li>
+                    <li>Special Occasion Makeup</li>
+                    <li>Fashion Show Makeup</li>
+                    <li>Photography Makeup</li>
+                    <li>Television Makeup</li>
+                    <li>Theatre & Costume Makeup</li>
+                    <li>Performance Makeup</li>
+                    <li>Men's Makeup</li>
+                    <li>Face Painting</li>
+                    <li>Eyelash Extensions</li>
+                    <li>Makeup Artist Services</li>
+                </ul>
+            </div>
+        </div>
+
+
+        <!-- HAIR -->
+        <div class="service-card">
+            <button class="service-toggle" data-service="hair-services" aria-expanded="false">
+                <span class="service-number">02</span>
+                <span class="service-name">HAIR & TREATMENTS</span>
+                <span class="service-symbol">+</span>
+            </button>
+
+            <div class="service-details" id="hair-services" hidden>
+                <ul>
+                    <li>Hairstyling</li>
+                    <li>Hair Treatments</li>
+                    <li>Hair Straightening</li>
+                    <li>Keratin Hair Treatment</li>
+                    <li>Hair Spa</li>
+                </ul>
+            </div>
+        </div>
+
+
+        <!-- NAILS -->
+        <div class="service-card">
+            <button class="service-toggle" data-service="nail-services" aria-expanded="false">
+                <span class="service-number">03</span>
+                <span class="service-name">NAILS & PERSONAL CARE</span>
+                <span class="service-symbol">+</span>
+            </button>
+
+            <div class="service-details" id="nail-services" hidden>
+                <ul>
+                    <li>Nail Extensions</li>
+                    <li>Nail Art</li>
+                    <li>Manicure</li>
+                    <li>Pedicure</li>
+                    <li>Body Waxing</li>
+                    <li>Skincare</li>
+                    <li>Eyelash Extensions</li>
+                </ul>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- CREATIVE BREAK -->
+    <section class="creative-break">
+        <div class="creative-shape">✳</div>
+
+        <p>CONFIDENCE LOOKS GOOD ON YOU.</p>
+
+        <h2>
+            OWN YOUR<br>
+            <span>LOOK.</span>
+        </h2>
+
+        <div class="creative-caption">
+            A LITTLE COLOUR. A LOT OF PERSONALITY.
+        </div>
+    </section>
+
+
+    <!-- COURSES SECTION -->
+    <section class="courses section-padding" id="courses">
+
+        <div class="section-label">
+            <span>03</span> / LEARN WITH US
+        </div>
+
+        <div class="section-heading">
+            <h2>TURN YOUR PASSION<br>INTO <span>SKILL.</span></h2>
+
+            <p>
+                Explore professional learning opportunities
+                in beauty, makeup, hair and nail artistry.
+            </p>
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <span class="course-number">01</span>
+                <div class="course-icon">✳</div>
+                <h3>MAKEUP ARTIST COURSE</h3>
+                <p>
+                    Learn makeup techniques and develop
+                    your makeup artistry skills.
+                </p>
+                <span class="course-tag">MAKEUP EDUCATION</span>
+            </div>
+
+            <div class="course-card">
+                <span class="course-number">02</span>
+                <div class="course-icon">✦</div>
+                <h3>NAIL COURSES</h3>
+                <p>
+                    Explore nail artistry and nail extension
+                    techniques through professional learning.
+                </p>
+                <span class="course-tag">NAIL EDUCATION</span>
+            </div>
+
+            <div class="course-card">
+                <span class="course-number">03</span>
+                <div class="course-icon">✳</div>
+                <h3>HAIR COURSES</h3>
+                <p>
+                    Learn about hairstyling and different
+                    hair treatment techniques.
+                </p>
+                <span class="course-tag">HAIR EDUCATION</span>
+            </div>
+
+        </div>
+
+        <div class="course-note">
+            Makeup classes and private makeup lessons are also available.
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+
+        <div class="section-label">
+            <span>04</span> / FIND US
+        </div>
+
+        <div class="contact-content">
+
+            <div>
+                <p class="eyebrow">YOUR NEXT BEAUTY APPOINTMENT STARTS HERE</p>
+
+                <h2>
+                    COME<br>
+                    <span>VISIT US.</span>
+                </h2>
+            </div>
+
+            <div class="contact-details">
+
+                <h3>URVASHI KISHORE</h3>
+
+                <p>MAKEUP STUDIO AND SALON</p>
+
+                <div class="address">
+                    <span>OUR ADDRESS</span>
+
+                    <p>
+                        Kursi Road, Sector I Main Road,<br>
+                        near Jankipuram, Gudamba Thana,<br>
+                        Lucknow, Uttar Pradesh – 226026.
+                    </p>
+                </div>
+
+                <a class="text-link"
+                   href="https://www.google.com/maps/search/?api=1&query=Urvashi+Kishore+Makeup+Studio+and+Salon+Kursi+Road+Lucknow"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    FIND US ON GOOGLE MAPS ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-main">
+            <a href="#home" class="footer-logo">
+                URVASHI <span>KISHORE.</span>
+            </a>
+
+            <p>MAKEUP STUDIO AND SALON</p>
+
+            <a href="#home" class="back-to-top">BACK TO TOP ↑</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 URVASHI KISHORE MAKEUP STUDIO AND SALON</span>
+            <span>BEAUTY • ARTISTRY • EXPRESSION</span>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+
+</body>
+</html>
